@@ -1,0 +1,32 @@
+# =========================
+# Dependencies (Wajib diabaikan)
+# =========================
+node_modules/
+
+# =========================
+# Environment Variables (Sangat Rahasia)
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# Database Dumps (Keamanan Data)
+# =========================
+*.sql
+*.dump
+*.sqlite
+
+# =========================
+# Hasil Build Frontend (Bisa di-generate ulang)
+# =========================
+frontend/dist/
+dist/
+build/
+
+# =========================
+# OS & Editor Files (Sampah sistem)
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
